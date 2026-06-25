@@ -1,0 +1,7 @@
+[25.06.2026 15:31:11] Creation du fichier Rapport
+[25.06.2026 15:31:11] nom affiche [OK]
+[25.06.2026 15:31:11] nom reel [OK]
+[25.06.2026 15:31:11] OS [OK]
+[25.06.2026 15:31:15] Adresse IP [OK]
+[25.06.2026 15:31:15] Espace disque [OK]
+[25.06.2026 15:31:15] Utilisateur [OK]

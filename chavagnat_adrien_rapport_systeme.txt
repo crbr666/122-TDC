@@ -1,0 +1,9 @@
+Rapport systeme local
+
+Nom affiche de la machine : poste-01
+Nom reel de la machine : THINKPAD_ADRIEN
+Version du systeme : Microsoft Windows 11 Professionnel
+Adresse IP principale : 10.2.13.182
+Espace disque disponible : 269.19 GO
+Utilisateur connecte : Achav
+Date et heure du rapport : 25.06.2026 15:31:15
